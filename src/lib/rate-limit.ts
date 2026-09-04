@@ -76,3 +76,28 @@ export function rateLimitKontrol(
     sifirlanmaMs: pencereMs,
   };
 }
+
+/**
+ * Küresel Devre Kesici (Global Circuit Breaker):
+ * Tüm sunucu genelinde (tüm IP'ler toplamı) dakika başına düşen maksimum istek sayısını sınırlar.
+ * Botnet ve dağıtık DDoS saldırılarında Gemini API maliyetinin patlamasını %100 engeller.
+ */
+let kureselZamanlar: number[] = [];
+
+export function kureselRateLimitKontrol(
+  azamiKureselIstek = 30,
+  pencereMs = 60 * 1000,
+): { basarili: boolean; kalan: number } {
+  const simdi = Date.now();
+  const pencereBaslangici = simdi - pencereMs;
+
+  kureselZamanlar = kureselZamanlar.filter((z) => z > pencereBaslangici);
+
+  if (kureselZamanlar.length >= azamiKureselIstek) {
+    return { basarili: false, kalan: 0 };
+  }
+
+  kureselZamanlar.push(simdi);
+  return { basarili: true, kalan: azamiKureselIstek - kureselZamanlar.length };
+}
+

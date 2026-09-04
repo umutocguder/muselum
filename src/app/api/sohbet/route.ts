@@ -1,12 +1,16 @@
 import { ApiError, GoogleGenAI } from "@google/genai";
 import { SISTEM_YONERGESI } from "@/lib/prompt";
-import { istemciIpAl, rateLimitKontrol } from "@/lib/rate-limit";
+import {
+  istemciIpAl,
+  kureselRateLimitKontrol,
+  rateLimitKontrol,
+} from "@/lib/rate-limit";
 
 export const runtime = "nodejs";
 export const maxDuration = 60;
 
 const VARSAYILAN_MODEL = process.env.GEMINI_MODEL || "gemini-3.6-flash";
-const AZAMI_MESAJ = 40;
+const AZAMI_MESAJ = 10;
 
 type GelenEk = {
   ad: string;
@@ -63,8 +67,21 @@ function hatayiAcikla(hata: unknown, model: string): string {
 }
 
 export async function POST(istek: Request) {
+  // 1. Koruması: Küresel Devre Kesici (Tüm sunucuda dakikada maksimum 30 istek)
+  const kuresel = kureselRateLimitKontrol(30, 60 * 1000);
+  if (!kuresel.basarili) {
+    return Response.json(
+      {
+        error:
+          "Sunucu genelinde aşırı yoğunluk algılandı. Maliyet ve güvenlik koruması nedeniyle lütfen 1 dakika bekleyin.",
+      },
+      { status: 429 },
+    );
+  }
+
+  // 2. Koruması: IP Bazlı İstek Sınırı (IP başına dakikada maksimum 10 istek)
   const ip = istemciIpAl(istek);
-  const limit = rateLimitKontrol(ip, 20, 60 * 1000);
+  const limit = rateLimitKontrol(ip, 10, 60 * 1000);
   if (!limit.basarili) {
     return Response.json(
       {
@@ -114,7 +131,7 @@ export async function POST(istek: Request) {
     for (const ek of m.ekler ?? []) {
       if (ek.metin) {
         parcalar.push({
-          text: `--- Ek belge: ${ek.ad} ---\n${ek.metin}\n--- Belge sonu ---`,
+          text: `--- Ek belge: ${ek.ad} ---\n${ek.metin.slice(0, 5000)}\n--- Belge sonu ---`,
         });
       } else if (ek.veri) {
         parcalar.push({
@@ -123,7 +140,7 @@ export async function POST(istek: Request) {
       }
     }
 
-    if (m.icerik.trim()) parcalar.push({ text: m.icerik });
+    if (m.icerik.trim()) parcalar.push({ text: m.icerik.slice(0, 2000) });
     if (parcalar.length === 0) parcalar.push({ text: "(boş mesaj)" });
 
     return { role: m.rol === "assistant" ? "model" : "user", parts: parcalar };
@@ -135,10 +152,14 @@ export async function POST(istek: Request) {
   const akis = new ReadableStream({
     async start(kontrolcu) {
       try {
+        // 3. Koruması: Jeton/Token Sınırlaması (maxOutputTokens: 1500)
         const yanit = await ai.models.generateContentStream({
           model,
           contents: icerikler,
-          config: { systemInstruction: yonerge },
+          config: {
+            systemInstruction: yonerge,
+            maxOutputTokens: 1500,
+          },
         });
 
         for await (const parca of yanit) {
