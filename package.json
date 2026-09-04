@@ -2,6 +2,7 @@
   "name": "muselum",
   "version": "0.1.0",
   "private": true,
+  "author": "11hopem (11 Hopem Software Ltd. Şti.) <umutocgdr@gmail.com>",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

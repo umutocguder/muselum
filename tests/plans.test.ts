@@ -1,3 +1,12 @@
+/**
+ * Created by 11hopem (11 Hopem Software Ltd. Şti.)
+ * Contact: umutocgdr@gmail.com
+ *
+ * Copyright (c) 2026 11hopem. All rights reserved.
+ * Licensed under proprietary software license terms.
+ * Any unauthorized reproduction, transfer, or distribution is strictly prohibited.
+ */
+
 import test from 'node:test';
 import assert from 'node:assert';
 import { UCRETSIZ_FIYAT, PLUS_FIYAT, UCRETSIZ_OZELLIKLERI, PLUS_OZELLIKLERI } from '../src/lib/planlar.ts';
