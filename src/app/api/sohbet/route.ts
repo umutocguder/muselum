@@ -67,26 +67,26 @@ function hatayiAcikla(hata: unknown, model: string): string {
 }
 
 export async function POST(istek: Request) {
-  // 1. Koruması: Küresel Devre Kesici (Tüm sunucuda dakikada maksimum 30 istek)
-  const kuresel = kureselRateLimitKontrol(30, 60 * 1000);
+  // 1. Koruması: Küresel Devre Kesici (Tüm sunucuda dakikada maksimum 120 istek)
+  const kuresel = kureselRateLimitKontrol(120, 60 * 1000);
   if (!kuresel.basarili) {
     return Response.json(
       {
         error:
-          "Sunucu genelinde aşırı yoğunluk algılandı. Maliyet ve güvenlik koruması nedeniyle lütfen 1 dakika bekleyin.",
+          "Sunucu genelinde anlık yoğunluk var. Korumalar nedeniyle lütfen birkaç saniye bekleyip tekrar deneyin.",
       },
       { status: 429 },
     );
   }
 
-  // 2. Koruması: IP Bazlı İstek Sınırı (IP başına dakikada maksimum 10 istek)
+  // 2. Koruması: IP Bazlı İstek Sınırı (IP başına dakikada maksimum 30 istek)
   const ip = istemciIpAl(istek);
-  const limit = rateLimitKontrol(ip, 10, 60 * 1000);
+  const limit = rateLimitKontrol(ip, 30, 60 * 1000);
   if (!limit.basarili) {
     return Response.json(
       {
         error:
-          "Çok fazla istek gönderdiniz. Güvenlik ve kota koruması nedeniyle lütfen 1 dakika bekleyin.",
+          "Çok fazla istek gönderdiniz. Lütfen 1 dakika bekleyip tekrar deneyin.",
       },
       {
         status: 429,
@@ -119,7 +119,12 @@ export async function POST(istek: Request) {
     return Response.json({ error: "Geçersiz mesaj listesi." }, { status: 400 });
   }
 
-  const model = govde.model?.trim() || VARSAYILAN_MODEL;
+  // Eski/geçersiz model kalıntılarını varsayılana düşür
+  let model = govde.model?.trim() || VARSAYILAN_MODEL;
+  if (model.includes("1.5") || model.includes("1.0")) {
+    model = VARSAYILAN_MODEL;
+  }
+
   const ek = govde.ekYonerge?.trim().slice(0, 1000);
   const yonerge = ek
     ? `${SISTEM_YONERGESI}\n\n## Kullanıcının ek tercihleri\n${ek}`
@@ -152,15 +157,28 @@ export async function POST(istek: Request) {
   const akis = new ReadableStream({
     async start(kontrolcu) {
       try {
-        // 3. Koruması: Jeton/Token Sınırlaması (maxOutputTokens: 1500)
-        const yanit = await ai.models.generateContentStream({
-          model,
-          contents: icerikler,
-          config: {
-            systemInstruction: yonerge,
-            maxOutputTokens: 1500,
-          },
-        });
+        let yanit;
+        try {
+          yanit = await ai.models.generateContentStream({
+            model,
+            contents: icerikler,
+            config: {
+              systemInstruction: yonerge,
+              maxOutputTokens: 1500,
+            },
+          });
+        } catch (mHata) {
+          // Model bulunamazsa veya eskidiyse otomatik varsayılan modele düş
+          console.warn(`[API /sohbet] "${model}" hatası, varsayılana geçiliyor.`, mHata);
+          yanit = await ai.models.generateContentStream({
+            model: VARSAYILAN_MODEL,
+            contents: icerikler,
+            config: {
+              systemInstruction: yonerge,
+              maxOutputTokens: 1500,
+            },
+          });
+        }
 
         for await (const parca of yanit) {
           if (parca.text) kontrolcu.enqueue(kodlayici.encode(parca.text));
