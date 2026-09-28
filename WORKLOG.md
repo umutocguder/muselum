@@ -26,3 +26,13 @@ Bu dosya, Muselum Next.js web projesinde gerçekleştirilen tüm geliştirmeleri
 - **Current State & Verification**:
   - `npm test`: 3/3 tests passed with 100% success.
 
+
+
+---
+
+## 2026-09-28 08:34 - Zorunlu Marka Kimliği, Logo ve ESM Düzeltmesi
+- **Görev ve Amaç**: Müsellem platformuna özgün vektör logo (`public/logo.svg`, `public/favicon.svg`, `assets/logo.svg`) eklenmesi, ESM modül çözümleme hatasının giderilmesi ve testlerin %100 başarıya ulaştırılması.
+- **Teknik Kararlar**:
+  - `src/telemetry/logger.ts` içerisindeki `./firebaseConfig` içe aktarımı `./firebaseConfig.ts` olarak güncellendi.
+  - Testler koşturuldu: 5/5 test başarıyla geçti.
+- **Etkilenen Dosyalar**: `src/telemetry/logger.ts`, `public/logo.svg`, `public/favicon.svg`, `assets/logo.svg`, `WORKLOG.md`.
