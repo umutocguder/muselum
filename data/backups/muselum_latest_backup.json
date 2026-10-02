@@ -1,0 +1,33 @@
+{
+  "version": "1.0.0",
+  "platform": "Muselum AI Hukuk ve Belge Asistanı",
+  "timestamp": "2026-10-02T21:34:32.229Z",
+  "plans": {
+    "ucretsiz": {
+      "fiyat": "0 ₺",
+      "ozellikler": [
+        "Sınırsız hukuki soru",
+        "UDF, PDF ve DOCX belge ekleme",
+        "Sesli soru sorma",
+        "Sohbet geçmişi"
+      ]
+    },
+    "plus": {
+      "fiyat": "199 ₺",
+      "ozellikler": [
+        "Sınırsız hukuki soru",
+        "UDF, PDF ve DOCX belge ekleme",
+        "Sesli soru sorma",
+        "Sohbet geçmişi",
+        "Daha güçlü modeller (Pro)",
+        "Uzun belgelerde öncelikli işleme",
+        "Öncelikli destek"
+      ]
+    }
+  },
+  "schema": {
+    "available": true,
+    "length": 3660,
+    "sha256": "b725bfbfc7a5d799a99bbbe68cb3cb39b4765c9d3314034146701945fe021bfd"
+  }
+}

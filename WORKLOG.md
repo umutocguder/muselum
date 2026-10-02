@@ -4,6 +4,33 @@ Bu dosya, Muselum Next.js web projesinde gerçekleştirilen tüm geliştirmeleri
 
 ---
 
+### [2026-10-03 00:34] Zorunlu Otonom Backend ve Veri Yedekleme Standardı Uygulaması
+- **Görev ve Amaç**:
+  - Global kural standardı (Madde 17) uyarınca Muselum abonelik planları, sistem konfigürasyonu ve Supabase veritabanı şemasının otonom yedekleme altyapısının kurulması.
+  - Sistemin kullanıcı müdahalesi olmadan derleme öncesi (`prebuild`), test öncesi ve betik tetikleyicisiyle otomatik snapshot oluşturması.
+- **Teknik Kararlar ve Mimari Değişiklikler**:
+  1. **Yedekleme Servisi (`src/lib/backupService.ts`)**:
+     - `createMuselumBackup()`, `verifyMuselumBackupIntegrity()`, `restoreMuselumFromBackup()` fonksiyonları eklendi.
+     - SHA-256 bütünlük kontrolü ve `muselum_checksums.json` denetim kaydı oluşturuldu (maks. 30 kayıt döngüsü).
+     - Zaman damgalı anlık görüntüler (`muselum_backup_*.json`) ve `muselum_latest_backup.json` üretimi sağlandı.
+  2. **Otomasyon Betiği ve Kanca (`scripts/backupMuselumData.mjs`)**:
+     - `npm run backup` ve `prebuild` hook'ları ile Next.js derlemesi öncesinde otomatik veri yedekleme sağlandı.
+  3. **Git ve Dizin Hijyeni (`.gitignore`)**:
+     - Zaman damgalı yedekler `.gitignore`'a eklendi; en güncel yedek ve denetim logu repoda güvenceye alındı.
+  4. **Otomatik Testler (`tests/backup.test.ts`)**:
+     - Snapshot üretimi, SHA-256 doğrulama, bütünlük kontrolü ve yedekten geri yükleme testleri yazıldı.
+- **Etkilenen Dosyalar**:
+  - [src/lib/backupService.ts](file:///Users/umut/mycodespaces/muselum/src/lib/backupService.ts)
+  - [scripts/backupMuselumData.mjs](file:///Users/umut/mycodespaces/muselum/scripts/backupMuselumData.mjs)
+  - [tests/backup.test.ts](file:///Users/umut/mycodespaces/muselum/tests/backup.test.ts)
+  - [package.json](file:///Users/umut/mycodespaces/muselum/package.json)
+  - [.gitignore](file:///Users/umut/mycodespaces/muselum/.gitignore)
+- **Mevcut Durum ve Doğrulama**:
+  - `npm test`: 8/8 birim testi %100 BAŞARILI.
+  - Yedekleme bütünlüğü ve SHA-256 hash doğrulaması teyit edildi.
+
+---
+
 ### [2026-09-04 09:22] Proje Standardizasyonu ve GitHub Entegrasyonu
 - **Görev ve Amaç**: Muselum projesinin evrensel proje standartlarına kavuşturulması, AI Handoff kural setinin (`AGENTS.md`, `CLAUDE.md`, `WORKLOG.md`) tanımlanması ve GitHub Private reposuna pushlanması.
 - **Teknik Kararlar**:
