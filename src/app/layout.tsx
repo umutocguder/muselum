@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     "Hukuk Asistanı",
     "Muselum",
   ],
-  authors: [{ name: "11hopem Software Ltd. Şti.", url: "https://11hopem-software.vercel.app" }],
+  authors: [{ name: "11Hopem", url: "https://11hopem-software.vercel.app" }],
   creator: "11hopem Software",
   icons: {
     icon: [
