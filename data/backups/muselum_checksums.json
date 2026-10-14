@@ -1,5 +1,50 @@
 [
   {
+    "timestamp": "2026-10-14T07:38:51.490Z",
+    "platform": "Muselum AI Hukuk ve Belge Asistanı",
+    "plansCount": 2,
+    "sha256": "0ea9370d18106ac8b6377f33791c3bd819d56621a14bb91a59d05c3d86a34acd",
+    "fileSize": 813,
+    "backupFile": "muselum_backup_2026-10-14T07-38-51-490Z.json",
+    "latestBackupFile": "muselum_latest_backup.json"
+  },
+  {
+    "timestamp": "2026-10-14T07:38:40.931Z",
+    "platform": "Muselum AI Hukuk ve Belge Asistanı",
+    "plansCount": 2,
+    "sha256": "4b1ae3cac6c1bfeb66a96a3c7283480ea208fcbd638f918d99000f26c6c842db",
+    "fileSize": 813,
+    "backupFile": "muselum_backup_2026-10-14T07-38-40-931Z.json",
+    "latestBackupFile": "muselum_latest_backup.json"
+  },
+  {
+    "timestamp": "2026-10-14T07:17:43.800Z",
+    "platform": "Muselum AI Hukuk ve Belge Asistanı",
+    "plansCount": 2,
+    "sha256": "6fce5aa32fbaa25443e43322549fd801aee67cc37649368c168f9c01e8b46ec5",
+    "fileSize": 813,
+    "backupFile": "muselum_backup_2026-10-14T07-17-43-799Z.json",
+    "latestBackupFile": "muselum_latest_backup.json"
+  },
+  {
+    "timestamp": "2026-10-14T07:13:19.458Z",
+    "platform": "Muselum AI Hukuk ve Belge Asistanı",
+    "plansCount": 2,
+    "sha256": "a857093ba323752e94cefacd544ff8be31278aeeb5c701fc36af52c382c88de9",
+    "fileSize": 813,
+    "backupFile": "muselum_backup_2026-10-14T07-13-19-458Z.json",
+    "latestBackupFile": "muselum_latest_backup.json"
+  },
+  {
+    "timestamp": "2026-10-14T07:13:13.531Z",
+    "platform": "Muselum AI Hukuk ve Belge Asistanı",
+    "plansCount": 2,
+    "sha256": "e0f1e0d7397142bcdd3c6ea958d7a115966ecedfdddfc3c33cfc403fbdd0012d",
+    "fileSize": 813,
+    "backupFile": "muselum_backup_2026-10-14T07-13-13-531Z.json",
+    "latestBackupFile": "muselum_latest_backup.json"
+  },
+  {
     "timestamp": "2026-10-12T13:44:46.234Z",
     "platform": "Muselum AI Hukuk ve Belge Asistanı",
     "plansCount": 2,

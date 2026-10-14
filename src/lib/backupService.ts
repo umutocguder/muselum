@@ -11,7 +11,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { UCRETSIZ_FIYAT, PLUS_FIYAT, UCRETSIZ_OZELLIKLERI, PLUS_OZELLIKLERI } from './planlar.ts';
+import { UCRETSIZ_FIYAT, PLUS_FIYAT, UCRETSIZ_OZELLIKLERI, PLUS_OZELLIKLERI } from './planlar';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);

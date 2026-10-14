@@ -4,7 +4,7 @@
  * Licensed under 11Hopem Proprietary License.
  */
 
-import { FIREBASE_ECOSYSTEM_CONFIG } from './firebaseConfig.ts';
+import { FIREBASE_ECOSYSTEM_CONFIG } from './firebaseConfig';
 
 export interface LogEntry {
   timestamp: string;
