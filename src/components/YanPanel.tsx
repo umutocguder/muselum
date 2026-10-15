@@ -232,7 +232,14 @@ export function YanPanel({
           </div>
 
           <p className="px-2.5 pt-0.5 text-center text-[11px] text-muted">
-            powered by 11hopem software
+            <a
+              href="https://11hopem.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:underline hover:text-fg transition-colors"
+            >
+              powered by 11Hopem
+            </a>
           </p>
         </div>
       </aside>

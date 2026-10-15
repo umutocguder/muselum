@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     template: "%s | Muselum",
   },
   description:
-    "Anayasa, Kanunlar, Yönetmelikler ve Tarihsel/Osmanlıca Arşiv Belgesi transkripsiyonu için profesyonel yapay zekâ asistanı. 11hopem Software güvencesiyle.",
+    "Anayasa, Kanunlar, Yönetmelikler ve Tarihsel/Osmanlıca Arşiv Belgesi transkripsiyonu için profesyonel yapay zekâ asistanı. 11Hopem güvencesiyle.",
   keywords: [
     "Türk Hukuku",
     "Mevzuat",
@@ -22,8 +22,8 @@ export const metadata: Metadata = {
     "Hukuk Asistanı",
     "Muselum",
   ],
-  authors: [{ name: "11Hopem", url: "https://11hopem-software.vercel.app" }],
-  creator: "11hopem Software",
+  authors: [{ name: "11Hopem", url: "https://11hopem.com" }],
+  creator: "11Hopem",
   icons: {
     icon: [
       { url: "/favicon.svg", type: "image/svg+xml" },

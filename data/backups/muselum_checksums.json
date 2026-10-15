@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-10-15T14:21:50.200Z",
+    "platform": "Muselum AI Hukuk ve Belge Asistanı",
+    "plansCount": 2,
+    "sha256": "c4f0ea1dd27969580015b1da3b5d829013d57482a7501627c8ba30f1a45b7968",
+    "fileSize": 813,
+    "backupFile": "muselum_backup_2026-10-15T14-21-50-199Z.json",
+    "latestBackupFile": "muselum_latest_backup.json"
+  },
+  {
     "timestamp": "2026-10-14T07:38:51.490Z",
     "platform": "Muselum AI Hukuk ve Belge Asistanı",
     "plansCount": 2,
