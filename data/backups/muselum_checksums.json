@@ -1,5 +1,23 @@
 [
   {
+    "timestamp": "2026-10-19T01:56:43.384Z",
+    "platform": "Muselum AI Hukuk ve Belge Asistanı",
+    "plansCount": 2,
+    "sha256": "84ae1602a6b4f2d0fef5def15b77dcd85970053018d0951737dc409e40bc7ce4",
+    "fileSize": 813,
+    "backupFile": "muselum_backup_2026-10-19T01-56-43-383Z.json",
+    "latestBackupFile": "muselum_latest_backup.json"
+  },
+  {
+    "timestamp": "2026-10-19T01:56:02.621Z",
+    "platform": "Muselum AI Hukuk ve Belge Asistanı",
+    "plansCount": 2,
+    "sha256": "db802537efd5fd0798c7c7075ac491e32857f7bf9c54594b631027cde1c21d9e",
+    "fileSize": 813,
+    "backupFile": "muselum_backup_2026-10-19T01-56-02-620Z.json",
+    "latestBackupFile": "muselum_latest_backup.json"
+  },
+  {
     "timestamp": "2026-10-15T14:21:50.200Z",
     "platform": "Muselum AI Hukuk ve Belge Asistanı",
     "plansCount": 2,
