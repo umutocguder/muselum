@@ -35,7 +35,7 @@ export class TelemetryLogger {
     cloudEndpoint?: string;
     autoCapture?: boolean;
   } = {}) {
-    this.appName = config.appName || 'muselum';
+    this.appName = config.appName || '11muselum';
     this.appVersion = config.appVersion || '1.0.0';
     this.projectId = config.projectId || FIREBASE_ECOSYSTEM_CONFIG.projectId;
     this.localKey = config.localKey || `${this.appName}_telemetry_logs`;
@@ -159,4 +159,4 @@ export class TelemetryLogger {
   }
 }
 
-export const logger = new TelemetryLogger({ appName: 'muselum' });
+export const logger = new TelemetryLogger({ appName: '11muselum' });

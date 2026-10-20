@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Kullanım Şartları ve Sorumluluk Reddi",
-  description: "Muselum platformu Kullanım Koşulları ve Hukuki Sorumluluk Reddi Bildirimi.",
+  description: "11 Muselum platformu Kullanım Koşulları ve Hukuki Sorumluluk Reddi Bildirimi.",
 };
 
 export default function KullanimSartlari() {
@@ -12,7 +12,7 @@ export default function KullanimSartlari() {
       <header className="border-b border-border bg-panel px-4 py-4 sm:px-8">
         <div className="mx-auto flex max-w-4xl items-center justify-between">
           <Link href="/" className="text-lg font-bold tracking-tight text-fg">
-            Muselum
+            11 Muselum
           </Link>
           <Link
             href="/"
@@ -29,11 +29,11 @@ export default function KullanimSartlari() {
             Kullanım Şartları ve Sorumluluk Reddi
           </h1>
           <p className="text-sm text-muted">
-            Son Güncelleme Tarihi: 4 Eylül 2026
+            Son Güncelleme Tarihi: 20 Ekim 2026
           </p>
 
           <p className="leading-relaxed">
-            Muselum platformuna erişerek veya platformu kullanarak aşağıdaki kullanım
+            11 Muselum platformuna erişerek veya platformu kullanarak aşağıdaki kullanım
             şartlarını kabul etmiş sayılırsınız. Lütfen bu koşulları dikkatlice okuyunuz.
           </p>
 
@@ -42,18 +42,18 @@ export default function KullanimSartlari() {
               ⚠️ ÖNEMLİ HUKUKİ SORUMLULUK REDDİ BİLDİRİMİ
             </h3>
             <p className="mt-2 text-sm leading-relaxed">
-              Muselum, Türk mevzuatı tabanlı bir yapay zekâ sohbet asistanıdır.
+              11 Muselum, Türk mevzuatı tabanlı bir yapay zekâ sohbet asistanıdır.
               Platform tarafından üretilen yanıtlar, kanun maddesi atıfları, dilekçe
               taslakları ve hukuki analizler <strong>yalnızca genel bilgilendirme</strong>{" "}
               ve ön araştırma amacına yöneliktir.
               <br />
               <br />
-              Muselum bir hukuk bürosu veya avukat değildir. Üretilen çıktılar resmi
+              11 Muselum bir hukuk bürosu veya avukat değildir. Üretilen çıktılar resmi
               avukat tavsiyesi, hukuki mütalaa veya resmi bağlayıcılığı olan karar
               yerine geçmez. Mevzuat sık değiştiği için kritik uyuşmazlıklarda resmi
               gazete ve güncel mevzuat teyit edilmeli, ruhsatlı bir avukata danışılmalıdır.
               Üretilen içeriklerin kullanımından doğabilecek doğrudan veya dolaylı
-              zararlardan Muselum sorumlu tutulamaz.
+              zararlardan 11 Muselum sorumlu tutulamaz.
             </p>
           </div>
 
@@ -79,8 +79,8 @@ export default function KullanimSartlari() {
             2. Fikri Mülkiyet Hakları
           </h2>
           <p className="leading-relaxed">
-            Muselum platformunun tasarımı, kaynak kodları, logosu, altyapısı ve özgün
-            sistem prompt bileşenleri Muselum'a aittir. İzinsiz kopyalanamaz veya ticari
+            11 Muselum platformunun tasarımı, kaynak kodları, logosu, altyapısı ve özgün
+            sistem prompt bileşenleri 11 Muselum ve 11Hopem&apos;e aittir. İzinsiz kopyalanamaz veya ticari
             olarak yeniden satılamaz.
           </p>
 
@@ -88,7 +88,7 @@ export default function KullanimSartlari() {
             3. Hizmet Değişiklikleri ve Fesih
           </h2>
           <p className="leading-relaxed">
-            Muselum, sunulan hizmet özelliklerini, fiyatlandırma paketlerini veya kullanım
+            11 Muselum, sunulan hizmet özelliklerini, fiyatlandırma paketlerini veya kullanım
             şartlarını önceden haber vermeksizin güncelleme hakkını saklı tutar.
           </p>
         </article>

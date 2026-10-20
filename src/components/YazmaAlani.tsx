@@ -213,7 +213,7 @@ export function YazmaAlani({
                 }
               }}
               rows={1}
-              placeholder={yukleniyor ? "Belge okunuyor…" : "Muselum'a sorun"}
+              placeholder={yukleniyor ? "Belge okunuyor…" : "11 Muselum'a sorun"}
               aria-label="Mesajınız"
               className="max-h-50 flex-1 resize-none overflow-y-auto bg-transparent px-2 py-2 text-[15px] outline-none placeholder:text-muted"
             />

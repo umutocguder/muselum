@@ -15,10 +15,10 @@ test('FIREBASE_ECOSYSTEM_CONFIG targets umutocgdr@gmail.com and hopem-software-c
 });
 
 test('TelemetryLogger logs info, error and handles local storage safely', () => {
-  const logger = new TelemetryLogger({ appName: 'muselum-test' });
+  const logger = new TelemetryLogger({ appName: '11muselum-test' });
   const entry = logger.info('Document analysis started', { docId: 'doc-123' });
   assert.equal(entry?.level, 'INFO');
-  assert.equal(entry?.appName, 'muselum-test');
+  assert.equal(entry?.appName, '11muselum-test');
 
   const crash = logger.crash('Gemini parsing failure');
   assert.equal(crash?.level, 'CRASH');

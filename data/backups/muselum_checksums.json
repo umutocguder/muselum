@@ -1,5 +1,59 @@
 [
   {
+    "timestamp": "2026-10-20T06:49:59.794Z",
+    "platform": "11 Muselum AI Hukuk ve Belge Asistanı",
+    "plansCount": 2,
+    "sha256": "fccf689a8ab403e00a3926b98f7aad59f002d03f15f8e57eefcdbee5c6333374",
+    "fileSize": 816,
+    "backupFile": "muselum_backup_2026-10-20T06-49-59-793Z.json",
+    "latestBackupFile": "muselum_latest_backup.json"
+  },
+  {
+    "timestamp": "2026-10-20T06:49:57.707Z",
+    "platform": "11 Muselum AI Hukuk ve Belge Asistanı",
+    "plansCount": 2,
+    "sha256": "1d94fd167c1a523a898a91d50d76aed628f50800bedb7344d0f99b3ba119d004",
+    "fileSize": 816,
+    "backupFile": "muselum_backup_2026-10-20T06-49-57-707Z.json",
+    "latestBackupFile": "muselum_latest_backup.json"
+  },
+  {
+    "timestamp": "2026-10-20T06:48:57.344Z",
+    "platform": "11 Muselum AI Hukuk ve Belge Asistanı",
+    "plansCount": 2,
+    "sha256": "0ba67898a0e04612fbad5cc810ea4de305a2eaa66c1cffbe97f32cb2977f03a1",
+    "fileSize": 816,
+    "backupFile": "muselum_backup_2026-10-20T06-48-57-343Z.json",
+    "latestBackupFile": "muselum_latest_backup.json"
+  },
+  {
+    "timestamp": "2026-10-20T06:48:45.478Z",
+    "platform": "11 Muselum AI Hukuk ve Belge Asistanı",
+    "plansCount": 2,
+    "sha256": "9f1cf61febf5a4d32334b4f4993970c2e8db2513708669ec12c6429018fdd77f",
+    "fileSize": 816,
+    "backupFile": "muselum_backup_2026-10-20T06-48-45-478Z.json",
+    "latestBackupFile": "muselum_latest_backup.json"
+  },
+  {
+    "timestamp": "2026-10-20T06:37:21.677Z",
+    "platform": "Muselum AI Hukuk ve Belge Asistanı",
+    "plansCount": 2,
+    "sha256": "f9e56ad2b2519dec45dc94f12942802e3540017cfc4ca4c475d1b6cda132322c",
+    "fileSize": 813,
+    "backupFile": "muselum_backup_2026-10-20T06-37-21-676Z.json",
+    "latestBackupFile": "muselum_latest_backup.json"
+  },
+  {
+    "timestamp": "2026-10-20T06:37:08.930Z",
+    "platform": "Muselum AI Hukuk ve Belge Asistanı",
+    "plansCount": 2,
+    "sha256": "4fffd09c2f76c69606d919c4c17b289538c84d2953172775d89ea4d80c1d5c8c",
+    "fileSize": 813,
+    "backupFile": "muselum_backup_2026-10-20T06-37-08-929Z.json",
+    "latestBackupFile": "muselum_latest_backup.json"
+  },
+  {
     "timestamp": "2026-10-15T14:21:50.200Z",
     "platform": "Muselum AI Hukuk ve Belge Asistanı",
     "plansCount": 2,
