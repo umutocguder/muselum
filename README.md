@@ -1,4 +1,4 @@
-# ⚖️ Muselum (PRO) — Türk Hukuku & Mevzuat Yapay Zekâ Asistanı
+# ⚖️ 11 Muselum (PRO) — Türk Hukuku & Mevzuat Yapay Zekâ Asistanı
 
 ![Next.js 16](https://img.shields.io/badge/Next.js-16_App_Router-black?style=flat-square&logo=next.js)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?style=flat-square&logo=typescript)
@@ -7,7 +7,7 @@
 ![Stripe](https://img.shields.io/badge/Stripe-Subscriptions-635BFF?style=flat-square&logo=stripe)
 ![Tailwind CSS 4](https://img.shields.io/badge/Tailwind-v4-38BDF8?style=flat-square&logo=tailwindcss)
 
-**Muselum**, Türkiye Cumhuriyeti mevzuatına (Anayasa, TMK, TBK, TCK, HMK, İİK, İş Kanunu, KVKK vb.) dayalı, sade ve anlaşılır Türkçe cevaplar üreten **üretim seviyesinde (Production-Ready / PRO)** bir yapay zekâ sohbet uygulamasıdır.
+**11 Muselum**, Türkiye Cumhuriyeti mevzuatına (Anayasa, TMK, TBK, TCK, HMK, İİK, İş Kanunu, KVKK vb.) dayalı, sade ve anlaşılır Türkçe cevaplar üreten **üretim seviyesinde (Production-Ready / PRO)** bir yapay zekâ sohbet uygulamasıdır.
 
 Hukukçular, stajyerler, hukuk öğrencileri ve vatandaşlar için kanun maddelerine doğrudan atıfta bulunan, UDF/PDF/DOCX dilekçe ve sözleşme analizleri yapabilen, sesli soru sorma imkânı tanıyan modüler bir mimariye sahiptir.
 
@@ -100,7 +100,7 @@ Stripe ile Plus paket aboneliği satışı gerçekleştirmek için:
 | `STRIPE_SECRET_KEY` | Stripe gizli API anahtarı (`sk_test_...` / `sk_live_...`) | Ödeme için Evet |
 | `STRIPE_WEBHOOK_SECRET` | Stripe Webhook imza doğrulama anahtarı (`whsec_...`) | Ödeme için Evet |
 | `STRIPE_PLUS_PRICE_ID` | Stripe Plus paketi Fiyat ID'si | Ödeme için Evet |
-| `NEXT_PUBLIC_SITE_URL` | Uygulama canlı site adresi (Örn: `https://muselum.com`) | Evet |
+| `NEXT_PUBLIC_SITE_URL` | Uygulama canlı site adresi (Örn: `https://11hopem.com`) | Evet |
 
 ---
 
@@ -144,10 +144,11 @@ muselum/
 
 ## ⚠️ Sorumluluk Reddi ve Mevzuat Uyarısı
 
-Muselum tarafından sunulan yanıtlar genel hukuki bilgilendirme mahiyetindedir. Mevzuat değişken yapıda olup somut uyuşmazlıklarda hukuki tavsiye veya avukat görüşü yerine geçmez. Kritik durumlarda resmi gazete ve güncel mevzuat metinleri teyit edilmelidir.
+11 Muselum tarafından sunulan yanıtlar genel hukuki bilgilendirme mahiyetindedir. Mevzuat değişken yapıda olup somut uyuşmazlıklarda hukuki tavsiye veya avukat görüşü yerine geçmez. Kritik durumlarda resmi gazete ve güncel mevzuat metinleri teyit edilmelidir.
 
 ---
 
-## 📄 Lisans
+## 📄 Lisans ve Telif
 
-Bu proje özel mülkiyete tabidir. Tüm hakları saklıdır.
+Copyright © 2026 11Hopem. Bu proje 11Hopem özel mülkiyetindedir. Tüm hakları saklıdır.
+İletişim: [https://11hopem.com](https://11hopem.com) | destek@11hopem.com

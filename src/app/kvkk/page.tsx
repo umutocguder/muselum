@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "KVKK Aydınlatma Metni",
-  description: "Muselum 6698 Sayılı Kişisel Verilerin Korunması Kanunu Aydınlatma Metni.",
+  description: "11 Muselum 6698 Sayılı Kişisel Verilerin Korunması Kanunu Aydınlatma Metni.",
 };
 
 export default function KvkkMetni() {
@@ -12,7 +12,7 @@ export default function KvkkMetni() {
       <header className="border-b border-border bg-panel px-4 py-4 sm:px-8">
         <div className="mx-auto flex max-w-4xl items-center justify-between">
           <Link href="/" className="text-lg font-bold tracking-tight text-fg">
-            Muselum
+            11 Muselum
           </Link>
           <Link
             href="/"
@@ -33,7 +33,7 @@ export default function KvkkMetni() {
           </p>
 
           <p className="leading-relaxed">
-            Muselum ("Veri Sorumlusu") olarak, 6698 sayılı Kişisel Verilerin Korunması
+            11 Muselum ("Veri Sorumlusu") olarak, 6698 sayılı Kişisel Verilerin Korunması
             Kanunu uyarınca, hizmetlerimizden faydalanan kullanıcılarımızın kişisel
             verilerinin korunması ve işlenmesi süreçlerinde şeffaflığı sağlamayı hedefliyoruz.
           </p>
@@ -93,8 +93,8 @@ export default function KvkkMetni() {
           <h2 className="text-xl font-bold tracking-tight">4. Başvuru Yolu</h2>
           <p className="leading-relaxed">
             Haklarınızı kullanmak için taleplerinizi{" "}
-            <a href="mailto:kvkk@muselum.com" className="underline">
-              kvkk@muselum.com
+            <a href="mailto:kvkk@11hopem.com" className="underline">
+              kvkk@11hopem.com
             </a>{" "}
             e-posta adresi üzerinden şirketimize iletebilirsiniz.
           </p>

@@ -204,7 +204,7 @@ export function GirisPenceresi({
         </button>
 
         <h2 className="text-lg font-semibold">
-          {kayitModu ? "Muselum hesabı oluşturun" : "Muselum'a giriş yapın"}
+          {kayitModu ? "11 Muselum hesabı oluşturun" : "11 Muselum'a giriş yapın"}
         </h2>
         <p className="mt-1 text-sm text-muted">
           {kayitModu

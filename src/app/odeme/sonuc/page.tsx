@@ -43,7 +43,7 @@ export default function OdemeSonucSayfasi() {
         href="/"
         className="mx-auto mt-6 rounded-lg bg-accent px-5 py-2.5 text-sm font-medium text-accent-fg transition-opacity hover:opacity-90"
       >
-        Muselum&apos;a dön
+        11 Muselum&apos;a dön
       </Link>
     </div>
   );

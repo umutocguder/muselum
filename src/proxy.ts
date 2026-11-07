@@ -8,7 +8,7 @@ export async function proxy(istek: NextRequest) {
   ) {
     if (istek.nextUrl.pathname.startsWith("/api/")) {
       return NextResponse.json(
-        { error: "Muselum geçici olarak bakımdadır ve erişime kapalıdır." },
+        { error: "11 Muselum geçici olarak bakımdadır ve erişime kapalıdır." },
         { status: 503 },
       );
     }
@@ -19,7 +19,7 @@ export async function proxy(istek: NextRequest) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Muselum - Bakım Çalışması</title>
+  <title>11 Muselum - Bakım Çalışması</title>
   <style>
     body { font-family: system-ui, -apple-system, sans-serif; background-color: #09090b; color: #f4f4f5; display: flex; height: 100vh; align-items: center; justify-content: center; margin: 0; padding: 1rem; box-sizing: border-box; text-align: center; }
     .box { max-width: 440px; width: 100%; padding: 2.5rem 2rem; border: 1px solid #27272a; border-radius: 1.25rem; background-color: #18181b; box-shadow: 0 20px 25px -5px rgba(0,0,0,0.5); }
@@ -31,7 +31,7 @@ export async function proxy(istek: NextRequest) {
 <body>
   <div class="box">
     <div class="icon">⚖️</div>
-    <h1>Muselum Erişime Kapalıdır</h1>
+    <h1>11 Muselum Erişime Kapalıdır</h1>
     <p>Sistemde yürütülen bakım ve güncelleme çalışmaları nedeniyle platform geçici olarak hizmete kapatılmıştır.</p>
   </div>
 </body>

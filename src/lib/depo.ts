@@ -1,7 +1,9 @@
 import { type Ayarlar, type Sohbet, VARSAYILAN_AYARLAR } from "@/lib/types";
 
-const SOHBET_ANAHTARI = "muselum.sohbetler";
-const AYAR_ANAHTARI = "muselum.ayarlar";
+const SOHBET_ANAHTARI = "11muselum.sohbetler";
+const ESKI_SOHBET_ANAHTARI = "muselum.sohbetler";
+const AYAR_ANAHTARI = "11muselum.ayarlar";
+const ESKI_AYAR_ANAHTARI = "muselum.ayarlar";
 
 export function kimlikUret(): string {
   if (typeof crypto !== "undefined" && "randomUUID" in crypto) {
@@ -13,7 +15,9 @@ export function kimlikUret(): string {
 export function sohbetleriYukle(): Sohbet[] {
   if (typeof window === "undefined") return [];
   try {
-    const ham = window.localStorage.getItem(SOHBET_ANAHTARI);
+    const ham =
+      window.localStorage.getItem(SOHBET_ANAHTARI) ||
+      window.localStorage.getItem(ESKI_SOHBET_ANAHTARI);
     if (!ham) return [];
     const veri: unknown = JSON.parse(ham);
     if (!Array.isArray(veri)) return [];
@@ -41,7 +45,9 @@ export function sohbetleriKaydet(sohbetler: Sohbet[]): void {
 export function ayarlariYukle(): Ayarlar {
   if (typeof window === "undefined") return VARSAYILAN_AYARLAR;
   try {
-    const ham = window.localStorage.getItem(AYAR_ANAHTARI);
+    const ham =
+      window.localStorage.getItem(AYAR_ANAHTARI) ||
+      window.localStorage.getItem(ESKI_AYAR_ANAHTARI);
     if (!ham) return VARSAYILAN_AYARLAR;
     return { ...VARSAYILAN_AYARLAR, ...JSON.parse(ham) };
   } catch {

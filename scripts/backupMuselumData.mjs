@@ -12,8 +12,8 @@ import { createMuselumBackup, verifyMuselumBackupIntegrity } from '../src/lib/ba
 try {
   const meta = createMuselumBackup();
   const isValid = verifyMuselumBackupIntegrity();
-  console.log(`[Muselum Backup Success] File: ${meta.backupFile}, Platform: ${meta.platform}, Plans: ${meta.plansCount}, Size: ${meta.fileSize} bytes, Verified: ${isValid}`);
+  console.log(`[11 Muselum Backup Success] File: ${meta.backupFile}, Platform: ${meta.platform}, Plans: ${meta.plansCount}, Size: ${meta.fileSize} bytes, Verified: ${isValid}`);
 } catch (err) {
-  console.error('[Muselum Backup Error]:', err.message);
+  console.error('[11 Muselum Backup Error]:', err.message);
   process.exit(1);
 }

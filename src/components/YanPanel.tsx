@@ -85,7 +85,7 @@ export function YanPanel({
       >
         <div className="flex items-center justify-between gap-2 p-3">
           <span className="px-2 text-[15px] font-semibold tracking-tight">
-            Muselum
+            11 Muselum
           </span>
           <button
             onClick={onKapat}

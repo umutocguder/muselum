@@ -1,17 +1,19 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://muselum.vercel.app";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://11hopem.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Muselum — Türk Hukuku & Tarihsel Belge OCR ve Arşiv Yapay Zekâsı",
-    template: "%s | Muselum",
+    default: "11 Muselum — Türk Hukuku & Tarihsel Belge OCR ve Arşiv Yapay Zekâsı",
+    template: "%s | 11 Muselum",
   },
   description:
     "Anayasa, Kanunlar, Yönetmelikler ve Tarihsel/Osmanlıca Arşiv Belgesi transkripsiyonu için profesyonel yapay zekâ asistanı. 11Hopem güvencesiyle.",
   keywords: [
+    "11 Muselum",
+    "11Muselum",
     "Türk Hukuku",
     "Mevzuat",
     "Yapay Zeka Hukuk",
@@ -36,15 +38,15 @@ export const metadata: Metadata = {
     type: "website",
     locale: "tr_TR",
     url: siteUrl,
-    title: "Muselum — Hukuk & Arşiv Yapay Zekâ Asistanı",
+    title: "11 Muselum — Hukuk & Arşiv Yapay Zekâ Asistanı",
     description:
       "Mevzuata ve tarihsel belgelere dayalı, profesyonel yapay zekâ platformu.",
-    siteName: "Muselum",
-    images: [{ url: "/og-image.png", width: 512, height: 512, alt: "Muselum Logo" }],
+    siteName: "11 Muselum",
+    images: [{ url: "/og-image.png", width: 512, height: 512, alt: "11 Muselum Logo" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Muselum — Hukuk & Arşiv Yapay Zekâsı",
+    title: "11 Muselum — Hukuk & Arşiv Yapay Zekâsı",
     description:
       "Mevzuat ve tarihsel arşiv analizi için yapay zekâ platformu.",
     images: ["/og-image.png"],
@@ -73,12 +75,13 @@ export default function KokDuzen({
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    "name": "Muselum",
+    "name": "11 Muselum",
+    "alternateName": ["11Muselum", "Muselum"],
     "applicationCategory": "LegalAndArchivalApplication",
     "description": "Mevzuat analizi ve tarihsel Osmanlıca arşiv belgesi transkripsiyon yapay zekâ platformu.",
-    "url": "https://muselum.vercel.app",
-    "logo": "https://muselum.vercel.app/favicon.svg",
-    "image": "https://muselum.vercel.app/og-image.png",
+    "url": "https://11hopem.com",
+    "logo": "https://11hopem.com/favicon.svg",
+    "image": "https://11hopem.com/og-image.png",
   };
 
   return (

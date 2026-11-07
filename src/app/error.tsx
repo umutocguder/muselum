@@ -10,7 +10,7 @@ export default function ErrorPage({
   reset: () => void;
 }) {
   useEffect(() => {
-    console.error("[Muselum Error Boundary]", error);
+    console.error("[11 Muselum Error Boundary]", error);
   }, [error]);
 
   return (
