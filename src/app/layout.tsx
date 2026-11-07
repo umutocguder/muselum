@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://muselum.vercel.app";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://11hopem.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -79,9 +79,9 @@ export default function KokDuzen({
     "alternateName": ["11Muselum", "Muselum"],
     "applicationCategory": "LegalAndArchivalApplication",
     "description": "Mevzuat analizi ve tarihsel Osmanlıca arşiv belgesi transkripsiyon yapay zekâ platformu.",
-    "url": "https://muselum.vercel.app",
-    "logo": "https://muselum.vercel.app/favicon.svg",
-    "image": "https://muselum.vercel.app/og-image.png",
+    "url": "https://11hopem.com",
+    "logo": "https://11hopem.com/favicon.svg",
+    "image": "https://11hopem.com/og-image.png",
   };
 
   return (

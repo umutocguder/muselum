@@ -100,7 +100,7 @@ Stripe ile Plus paket aboneliği satışı gerçekleştirmek için:
 | `STRIPE_SECRET_KEY` | Stripe gizli API anahtarı (`sk_test_...` / `sk_live_...`) | Ödeme için Evet |
 | `STRIPE_WEBHOOK_SECRET` | Stripe Webhook imza doğrulama anahtarı (`whsec_...`) | Ödeme için Evet |
 | `STRIPE_PLUS_PRICE_ID` | Stripe Plus paketi Fiyat ID'si | Ödeme için Evet |
-| `NEXT_PUBLIC_SITE_URL` | Uygulama canlı site adresi (Örn: `https://muselum.vercel.app`) | Evet |
+| `NEXT_PUBLIC_SITE_URL` | Uygulama canlı site adresi (Örn: `https://11hopem.com`) | Evet |
 
 ---
 
