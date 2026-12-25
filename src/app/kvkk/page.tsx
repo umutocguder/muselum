@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "KVKK Aydınlatma Metni",
-  description: "11 Muselum 6698 Sayılı Kişisel Verilerin Korunması Kanunu Aydınlatma Metni.",
+  description: "11Muselum 6698 Sayılı Kişisel Verilerin Korunması Kanunu Aydınlatma Metni.",
 };
 
 export default function KvkkMetni() {
@@ -12,7 +12,7 @@ export default function KvkkMetni() {
       <header className="border-b border-border bg-panel px-4 py-4 sm:px-8">
         <div className="mx-auto flex max-w-4xl items-center justify-between">
           <Link href="/" className="text-lg font-bold tracking-tight text-fg">
-            11 Muselum
+            11Muselum
           </Link>
           <Link
             href="/"
@@ -33,7 +33,7 @@ export default function KvkkMetni() {
           </p>
 
           <p className="leading-relaxed">
-            11 Muselum ("Veri Sorumlusu") olarak, 6698 sayılı Kişisel Verilerin Korunması
+            11Muselum ("Veri Sorumlusu") olarak, 6698 sayılı Kişisel Verilerin Korunması
             Kanunu uyarınca, hizmetlerimizden faydalanan kullanıcılarımızın kişisel
             verilerinin korunması ve işlenmesi süreçlerinde şeffaflığı sağlamayı hedefliyoruz.
           </p>

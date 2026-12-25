@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Gizlilik Politikası",
-  description: "11 Muselum platformu Gizlilik Politikası ve Veri İşleme Prensipleri.",
+  description: "11Muselum platformu Gizlilik Politikası ve Veri İşleme Prensipleri.",
 };
 
 export default function GizlilikPolitikasi() {
@@ -12,7 +12,7 @@ export default function GizlilikPolitikasi() {
       <header className="border-b border-border bg-panel px-4 py-4 sm:px-8">
         <div className="mx-auto flex max-w-4xl items-center justify-between">
           <Link href="/" className="text-lg font-bold tracking-tight text-fg">
-            11 Muselum
+            11Muselum
           </Link>
           <Link
             href="/"
@@ -33,7 +33,7 @@ export default function GizlilikPolitikasi() {
           </p>
 
           <p className="leading-relaxed">
-            11 Muselum olarak kullanıcılarımızın gizliliğine ve verilerinin
+            11Muselum olarak kullanıcılarımızın gizliliğine ve verilerinin
             güvenliğine azami önem veriyoruz. Bu Gizlilik Politikası, platformumuzu
             kullanırken toplanan, işlenen ve saklanan verilere ilişkin prensipleri
             açıklamaktadır.
@@ -43,9 +43,9 @@ export default function GizlilikPolitikasi() {
             1. Veri Saklama Mantığı (Yerel Öncelikli Gizlilik)
           </h2>
           <p className="leading-relaxed">
-            11 Muselum, kullanıcı gizliliğini temel alan bir mimariyle tasarlanmıştır.
+            11Muselum, kullanıcı gizliliğini temel alan bir mimariyle tasarlanmıştır.
             Sohbet geçmişiniz, yüklediğiniz belgeler (.udf, .pdf, .docx vb.) ve
-            ses kayıtlarınız 11 Muselum sunucularında kalıcı olarak saklanmaz. Tüm
+            ses kayıtlarınız 11Muselum sunucularında kalıcı olarak saklanmaz. Tüm
             sohbet verileriniz ve uygulama ayarlarınız yalnızca kullandığınız
             tarayıcının yerel hafızasında (<code>localStorage</code>) tutulur.
           </p>
@@ -67,7 +67,7 @@ export default function GizlilikPolitikasi() {
             Hesap oluşturmanız halinde e-posta adresiniz ve kullanıcı adınız Supabase
             altyapısında güvenli biçimde saklanır. Abonelik satın alımlarınızda
             kredi kartı ve ödeme bilgileriniz doğrudan uluslararası ödeme sağlayıcısı
-            Stripe altyapısında işlenir. 11 Muselum kredi kartı bilgilerinizi asla
+            Stripe altyapısında işlenir. 11Muselum kredi kartı bilgilerinizi asla
             görmez ve kaydetmez.
           </p>
 

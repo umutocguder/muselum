@@ -41,13 +41,13 @@ export default function OdemeSayfasi() {
         href="/"
         className="mb-6 text-sm text-muted transition-colors hover:text-fg"
       >
-        ← 11 Muselum&apos;a dön
+        ← 11Muselum&apos;a dön
       </Link>
 
       <div className="rounded-2xl border border-border p-6">
         <div className="flex items-center gap-2">
           <YildizIkonu className="size-5" />
-          <h1 className="text-lg font-semibold">11 Muselum Plus</h1>
+          <h1 className="text-lg font-semibold">11Muselum Plus</h1>
         </div>
 
         <p className="mt-3">
@@ -97,7 +97,7 @@ export default function OdemeSayfasi() {
 
         <p className="mt-4 flex items-start gap-1.5 text-xs leading-relaxed text-muted">
           <KalkanIkonu className="mt-0.5 size-3.5 shrink-0" />
-          Kart bilgileriniz 11 Muselum&apos;a hiç ulaşmaz; ödeme, sağlayıcının
+          Kart bilgileriniz 11Muselum&apos;a hiç ulaşmaz; ödeme, sağlayıcının
           kendi güvenli sayfasında alınır. Aboneliğinizi istediğiniz zaman
           iptal edebilirsiniz.
         </p>

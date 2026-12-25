@@ -31,7 +31,7 @@ export function createMuselumBackup() {
 
   const payload = {
     version: '1.0.0',
-    platform: '11 Muselum AI Hukuk ve Belge Asistanı',
+    platform: '11Muselum AI Hukuk ve Belge Asistanı',
     timestamp: new Date().toISOString(),
     plans: {
       ucretsiz: {

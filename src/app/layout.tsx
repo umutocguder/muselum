@@ -6,8 +6,8 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://11hopem.com";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "11 Muselum — Türk Hukuku & Tarihsel Belge OCR ve Arşiv Yapay Zekâsı",
-    template: "%s | 11 Muselum",
+    default: "11Muselum — Türk Hukuku & Tarihsel Belge OCR ve Arşiv Yapay Zekâsı",
+    template: "%s | 11Muselum",
   },
   description:
     "Anayasa, Kanunlar, Yönetmelikler ve Tarihsel/Osmanlıca Arşiv Belgesi transkripsiyonu için profesyonel yapay zekâ asistanı. 11Hopem güvencesiyle.",
@@ -38,15 +38,15 @@ export const metadata: Metadata = {
     type: "website",
     locale: "tr_TR",
     url: siteUrl,
-    title: "11 Muselum — Hukuk & Arşiv Yapay Zekâ Asistanı",
+    title: "11Muselum — Hukuk & Arşiv Yapay Zekâ Asistanı",
     description:
       "Mevzuata ve tarihsel belgelere dayalı, profesyonel yapay zekâ platformu.",
-    siteName: "11 Muselum",
-    images: [{ url: "/og-image.png", width: 512, height: 512, alt: "11 Muselum Logo" }],
+    siteName: "11Muselum",
+    images: [{ url: "/og-image.png", width: 512, height: 512, alt: "11Muselum Logo" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "11 Muselum — Hukuk & Arşiv Yapay Zekâsı",
+    title: "11Muselum — Hukuk & Arşiv Yapay Zekâsı",
     description:
       "Mevzuat ve tarihsel arşiv analizi için yapay zekâ platformu.",
     images: ["/og-image.png"],
@@ -78,8 +78,8 @@ export default function KokDuzen({
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    "name": "11 Muselum",
-    "alternateName": ["11Muselum", "Muselum"],
+    "name": "11Muselum",
+    "alternateName": ["11 Muselum", "Muselum"],
     "applicationCategory": "LegalAndArchivalApplication",
     "description": "Mevzuat analizi ve tarihsel Osmanlıca arşiv belgesi transkripsiyon yapay zekâ platformu.",
     "url": "https://11hopem.com",

@@ -19,7 +19,7 @@ import {
   CHECKSUM_LOG_PATH
 } from '../src/lib/backupService.ts';
 
-test('11 Muselum Backup: createMuselumBackup generates verified snapshot and checksums', () => {
+test('11Muselum Backup: createMuselumBackup generates verified snapshot and checksums', () => {
   const meta = createMuselumBackup();
   assert.ok(meta.sha256, 'SHA256 must be present');
   assert.ok(meta.plansCount > 0, 'Plans count must be greater than zero');
@@ -31,12 +31,12 @@ test('11 Muselum Backup: createMuselumBackup generates verified snapshot and che
   assert.strictEqual(computedHash, meta.sha256, 'SHA256 must match file content');
 });
 
-test('11 Muselum Backup: verifyMuselumBackupIntegrity validates active backup file', () => {
+test('11Muselum Backup: verifyMuselumBackupIntegrity validates active backup file', () => {
   const isValid = verifyMuselumBackupIntegrity();
   assert.strictEqual(isValid, true, 'Backup integrity should be valid');
 });
 
-test('11 Muselum Backup: restoreMuselumFromBackup parses and returns valid plans and schema', () => {
+test('11Muselum Backup: restoreMuselumFromBackup parses and returns valid plans and schema', () => {
   const restored = restoreMuselumFromBackup();
   assert.ok(restored.plans, 'Plans must be present');
   assert.ok(restored.plans.ucretsiz, 'Free plan must be present');

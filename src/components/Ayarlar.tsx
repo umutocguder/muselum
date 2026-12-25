@@ -184,7 +184,7 @@ export function AyarPenceresi({
             <ul className="mt-2 space-y-1.5 text-xs leading-relaxed text-muted">
               <li>
                 Sohbetleriniz ve yüklediğiniz belgeler yalnızca bu tarayıcıda
-                saklanır. 11 Muselum sunucularında hesabınıza bağlı hiçbir kayıt
+                saklanır. 11Muselum sunucularında hesabınıza bağlı hiçbir kayıt
                 tutulmaz.
               </li>
               <li>

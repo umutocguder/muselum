@@ -130,7 +130,7 @@ export function PlanPenceresi({
 
         <p className="border-t border-border px-6 py-4 text-xs leading-relaxed text-muted">
           Ödeme, sağlayıcının kendi güvenli sayfasında alınır; kart bilgileriniz
-          11 Muselum sunucularına hiç ulaşmaz. Aboneliğinizi istediğiniz zaman
+          11Muselum sunucularına hiç ulaşmaz. Aboneliğinizi istediğiniz zaman
           iptal edebilirsiniz.
         </p>
       </div>

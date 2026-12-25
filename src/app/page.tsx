@@ -236,7 +236,7 @@ export default function AnaSayfa() {
             <PanelIkonu className="size-5" />
           </button>
           <span className="truncate px-1 text-sm font-medium">
-            {aktif?.baslik ?? "11 Muselum"}
+            {aktif?.baslik ?? "11Muselum"}
           </span>
           <button
             onClick={yeniSohbet}
