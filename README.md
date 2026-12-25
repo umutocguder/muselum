@@ -1,4 +1,4 @@
-# 11 Muselum — Türk Mevzuatı Asistanı
+# 11Muselum — Türk Mevzuatı Asistanı
 
 Türk hukuku sorularına kanun ve madde numarası vererek sade Türkçe yanıt üreten sohbet uygulaması. UDF, PDF, DOCX ve görsel okur, sesle soru alır. Yanıtlar bilgi amaçlıdır, avukat görüşünün yerini tutmaz.
 

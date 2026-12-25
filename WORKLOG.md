@@ -1,12 +1,12 @@
-# Muselum Proje Günlüğü (Worklog & AI Context Handoff)
+# 11Muselum Proje Günlüğü (Worklog & AI Context Handoff)
 
-Bu dosya, Muselum Next.js web projesinde gerçekleştirilen tüm geliştirmeleri, mimari kararları ve sistem durumunu belgeler.
+Bu dosya, 11Muselum Next.js web projesinde gerçekleştirilen tüm geliştirmeleri, mimari kararları ve sistem durumunu belgeler.
 
 ---
 
 ### [2026-10-03 00:34] Zorunlu Otonom Backend ve Veri Yedekleme Standardı Uygulaması
 - **Görev ve Amaç**:
-  - Global kural standardı (Madde 17) uyarınca Muselum abonelik planları, sistem konfigürasyonu ve Supabase veritabanı şemasının otonom yedekleme altyapısının kurulması.
+  - Global kural standardı (Madde 17) uyarınca 11Muselum abonelik planları, sistem konfigürasyonu ve Supabase veritabanı şemasının otonom yedekleme altyapısının kurulması.
   - Sistemin kullanıcı müdahalesi olmadan derleme öncesi (`prebuild`), test öncesi ve betik tetikleyicisiyle otomatik snapshot oluşturması.
 - **Teknik Kararlar ve Mimari Değişiklikler**:
   1. **Yedekleme Servisi (`src/lib/backupService.ts`)**:
@@ -32,7 +32,7 @@ Bu dosya, Muselum Next.js web projesinde gerçekleştirilen tüm geliştirmeleri
 ---
 
 ### [2026-09-04 09:22] Proje Standardizasyonu ve GitHub Entegrasyonu
-- **Görev ve Amaç**: Muselum projesinin evrensel proje standartlarına kavuşturulması, AI Handoff kural setinin (`AGENTS.md`, `CLAUDE.md`, `WORKLOG.md`) tanımlanması ve GitHub Private reposuna pushlanması.
+- **Görev ve Amaç**: 11Muselum projesinin evrensel proje standartlarına kavuşturulması, AI Handoff kural setinin (`AGENTS.md`, `CLAUDE.md`, `WORKLOG.md`) tanımlanması ve GitHub Private reposuna pushlanması.
 - **Teknik Kararlar**:
   - Proje Çatısı: Next.js 15+ (App Router), TypeScript, Tailwind CSS, Supabase.
   - Yapay zeka devir standartları entegre edildi.
